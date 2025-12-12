@@ -1,0 +1,5 @@
+{
+  "name": "EngiView - Engineering Drawing Reviewer",
+  "description": "A specialized tool for engineering students and professionals to analyze technical drawings, schematics, and blueprints using AI to identify errors and suggest improvements.",
+  "requestFramePermissions": []
+}
